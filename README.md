@@ -48,6 +48,7 @@ Sunucu adı varsayılan olarak `localhost\SQLEXPRESS`'tir (Windows kimlik doğru
 | `sql/07_tests.sql` | İş kuralı testleri: 10 kural ihlali + iade tablosu + başarılı akış (veriyi değiştirir) |
 | `app/` | Streamlit arayüzü: tema seçimi, site sayfaları, giriş/kayıt, rol panelleri |
 | `run_sql.ps1` | SQL dosyalarını sırayla çalıştıran yardımcı |
+| `docs/ETT_Proje_Raporu.docx` | Proje raporu (Word) |
 
 ## Veri modeli
 
