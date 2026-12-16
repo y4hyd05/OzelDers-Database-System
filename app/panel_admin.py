@@ -8,7 +8,7 @@ from ui import page_head
 
 def render(user_id: int, name: str):
     page_head("Admin Paneli", "Yönetim")
-    page = nav(["💰 Finans", "📋 Randevular", "⚠️ Şikayetler", "👥 Kullanıcılar"], key="nav_admin")
+    page = nav(["💰 Finans", "📋 Randevular", "⚠️ Şikayetler", "👥 Kullanıcılar"], key="menu_admin")
     if page.endswith("Finans"):
         finance_tab()
     elif page.endswith("Randevular"):

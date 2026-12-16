@@ -204,7 +204,7 @@ iframe[height="0"] { display:none; }
 .od-section, .od-pagehead { text-align: center; }
 .od-section p { max-width: 640px; margin-left: auto; margin-right: auto; }
 /* Ust menu: tum butonlar sutununu doldurur, ayni yukseklikte */
-[class*="st-key-nav_"] button, [data-testid="stPopover"] > div > button, [data-testid="stPopover"] button { width: 100%; min-height: 40px; }
+[class*="st-key-nav_"] button, [data-testid="stPopover"] > div > button, [data-testid="stPopoverButton"] { width: 100%; min-height: 40px; }
 /* Esit kart yukseklikleri */
 .od-teacher .nm { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .od-teacher .hl { height: 2.7em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
@@ -219,8 +219,6 @@ iframe[height="0"] { display:none; }
 .od-step .d { min-height: 4.5em; }
 .od-cta { text-align: center; padding: 38px 36px 30px; }
 .od-cta p { max-width: 620px; margin: 0 auto; }
-/* Segment kontrol (kategori secici) ortada */
-[data-testid="stButtonGroup"] { justify-content: center; display: flex; }
 
 @keyframes od-spin { to { transform: rotate(360deg); } }
 @keyframes od-pulse { 0%,100% { opacity:.55 } 50% { opacity:1 } }

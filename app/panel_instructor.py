@@ -17,7 +17,7 @@ def render(user_id: int, name: str):
     c3.metric("Puan", f"⭐ {info.RatingAvg:.2f}")
     c4.metric("Tamamlanan ders", int(info.CompletedLessons))
 
-    page = nav(["📚 Derslerim", "🗓️ Takvimim", "🪪 Profilim", "💬 Yorumlar", "🏷️ Branşlarım"], key="nav_instructor")
+    page = nav(["📚 Derslerim", "🗓️ Takvimim", "🪪 Profilim", "💬 Yorumlar", "🏷️ Branşlarım"], key="menu_instructor")
     if page.endswith("Derslerim"):
         lessons_tab(user_id)
     elif page.endswith("Takvimim"):

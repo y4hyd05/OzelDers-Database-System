@@ -8,7 +8,7 @@ from ui import go, page_head
 
 def render(user_id: int, name: str):
     page_head("Öğrenci Paneli", f"Merhaba {name.split()[0]}")
-    page = nav(["🗂️ Randevularım", "📦 Paketlerim"], key="nav_student")
+    page = nav(["🗂️ Randevularım", "📦 Paketlerim"], key="menu_student")
     if page.endswith("Randevularım"):
         my_appointments_tab(user_id)
     else:
