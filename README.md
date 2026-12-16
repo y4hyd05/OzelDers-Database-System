@@ -42,7 +42,7 @@ Sunucu adı varsayılan olarak `localhost\SQLEXPRESS`'tir (Windows kimlik doğru
 | `sql/01_tables.sql` | 12 tablo, PK/FK/CHECK/UNIQUE/DEFAULT kısıtları, indeksler |
 | `sql/02_functions_views.sql` | 3 fonksiyon, 7 view |
 | `sql/03_triggers.sql` | 3 trigger (slot çakışması, öğrenci çakışması, puan ortalaması) |
-| `sql/04_procedures.sql` | 15 stored procedure (kayıt, giriş, rezervasyon, iptal, tamamlama, paket…) |
+| `sql/04_procedures.sql` | 14 stored procedure (kayıt, giriş, rezervasyon, iptal, tamamlama, paket…) |
 | `sql/05_seed_data.sql` | Örnek veri: 15 kullanıcı (8 eğitmen), 12 ders, 448 slot, 24 randevu senaryosu |
 | `sql/06_report_queries.sql` | 16 rapor sorgusu (JOIN, GROUP BY/HAVING, CTE, RANK, SUM OVER) |
 | `sql/07_tests.sql` | İş kuralı testleri: 10 kural ihlali + iade tablosu + başarılı akış (veriyi değiştirir) |
