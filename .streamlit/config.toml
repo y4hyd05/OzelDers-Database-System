@@ -1,0 +1,14 @@
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+# Iki tema da koyu; renkleri app/theme.py icindeki CSS degiskenleri belirler.
+base = "dark"
+primaryColor = "#C9A24A"
+backgroundColor = "#07070b"
+secondaryBackgroundColor = "#141a24"
+textColor = "#e9e6e0"
